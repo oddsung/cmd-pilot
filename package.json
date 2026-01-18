@@ -1,0 +1,47 @@
+{
+  "name": "cpil",
+  "version": "0.0.1",
+  "description": "AI-powered CLI command assistant",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "cpil": "./dist/cli.js"
+  },
+  "scripts": {
+    "dev": "bun run src/cli.ts",
+    "build": "bun build src/cli.ts --outdir dist --target bun && bun build src/index.ts --outdir dist --target bun",
+    "build:cli": "bun build src/cli.ts --compile --outfile dist/cpil",
+    "typecheck": "tsc --noEmit",
+    "lint": "echo 'Lint not configured'",
+    "test": "bun test"
+  },
+  "keywords": [
+    "cli",
+    "ai",
+    "assistant",
+    "terminal",
+    "command"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "inquirer": "^9.2.0",
+    "openai": "^4.0.0",
+    "@google/generative-ai": "^0.21.0",
+    "@mistralai/mistralai": "^1.0.0",
+    "octokit": "^4.0.0",
+    "dotenv": "^16.0.0",
+    "commander": "^11.0.0",
+    "chalk": "^5.0.0",
+    "ora": "^7.0.0",
+    "cli-table3": "^0.6.3",
+    "keytar": "^7.9.0",
+    "open": "^10.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0",
+    "@types/prompts": "^2.4.0",
+    "@types/inquirer": "^9.0.0"
+  }
+}
